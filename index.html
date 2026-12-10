@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حمزة لڨنب | شاعر</title>
+<meta name="description" content="الموقع الأدبي للشاعر حمزة لڨنب">
+<style>html.fl body{opacity:0}body{transition:opacity .4s ease}</style>
+<script>
+document.documentElement.classList.add('fl');
+(function(){
+  var done=function(){document.documentElement.classList.remove('fl')};
+  setTimeout(done,2500);
+  window.addEventListener('DOMContentLoaded',function(){
+    if(document.fonts&&document.fonts.load){
+      var t='حمزة لڨنب القصائد';
+      Promise.all([
+        document.fonts.load('400 1em Amiri',t),
+        document.fonts.load('700 1em Amiri',t),
+        document.fonts.load('400 1em Cairo',t),
+        document.fonts.load('600 1em Cairo',t)
+      ]).then(done,done);
+    }else done();
+  });
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600&display=block" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home">حمزة <span>لڨنب</span></a><nav><a href="#poems">القصائد</a><a href="#about">عن الشاعر</a></nav></header>
+<main>
+<section class="hero" id="home"><div class="stars" id="stars" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div><div><h1>حمزة لڨنب</h1><p class="verse" id="verse" aria-live="polite"></p><a class="btn" href="#poems">اقرأ القصائد</a></div></section>
+<section class="wrap" id="poems"><div class="head"><h2>القصائد</h2><span class="count" id="poem-count"></span></div><div id="poem-list"><p class="loading">تُفتح صفحات الديوان...</p></div></section>
+<section class="about" id="about"><h2>عن الشاعر</h2><p>حمزة لڨنب - شاعر يترك للكلمات أن تقول ما يعجز عنه الصمت.</p></section>
+</main>
+<footer><span>© <span id="year"></span> حمزة لڨنب</span><span>صُنع بحبٍّ للكلمة</span></footer>
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="قراءة القصيدة">
+<div class="rbar"><button id="close">إغلاق ✕</button><span class="sp"></span><button id="minus" aria-label="تصغير الخط">أ-</button><button id="plus" aria-label="تكبير الخط">أ+</button><button id="copy">نسخ</button></div>
+<article class="rbody"><h2 id="r-title"></h2><div class="d" id="r-date"></div><div class="orn"></div><div class="rtext" id="r-text"></div><div class="rnav"><button class="btn" id="next" style="color:var(--ink);border-color:var(--ink)">القصيدة السابقة</button><button class="btn" id="prev" style="color:var(--ink);border-color:var(--ink)">القصيدة التالية</button></div></article>
+</div>
+<script src="app.js"></script></body></html>
